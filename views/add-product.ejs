@@ -1,0 +1,16 @@
+<%- include('includes/start.ejs') %>
+<%- include('includes/navigator.ejs') %>
+<div class="mt-3">
+    <div class="container">
+        <div class="row">
+            <div class="col-4 border shadow-sm mx-auto p-2 rounded">
+                <form action="/admin/add-product" method="post">
+                    <label for="bookname" class="form-label">Book Name</label>
+                    <input type="text" name="bookname" id="bookname" class="form-control" placeholder="Enter book Control">
+                    <button class="btn btn-primary w-100 mt-2">Send Book Name</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+<%- include('includes/end.ejs') %>
